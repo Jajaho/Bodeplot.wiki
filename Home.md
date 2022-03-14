@@ -1,3 +1,5 @@
 Welcome to the bodeplot wiki!
 
-If you are looking for further reading on the topic of controlling instruments remotely, check out the [Resources](https://github.com/Jajaho/bodeplot/wiki/Recources) page.
+
+* The MATLAB Instrument Control Toolbox is a transitional state at the moment, more about that [here](https://github.com/Jajaho/bodeplot/wiki/Changes-to-the-MATLAB%C2%AE-ICT).
+* If you are looking for more information about controlling instruments remotely with MATLAB, check out the [Resources](https://github.com/Jajaho/bodeplot/wiki/Recources) page.

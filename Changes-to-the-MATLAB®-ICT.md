@@ -11,3 +11,4 @@ To keep track of the changes, see the [Instrument Control Toolbox Release Notes]
 
 ## In other news
 With the recent release of R2022a on the 9. of March a new support package for IVI & VXIplug&play drivers has been added (see [here](https://de.mathworks.com/matlabcentral/fileexchange/106370-instrument-control-toolbox-support-package-for-ivi-and-vxiplug-play-drivers)).
+This support page [here](https://de.mathworks.com/help/instrument/install-instrument-control-toolbox-support-package-for-ivi-and-vxiplugplay-drivers.html) has also some good information on setup and troubleshooting.

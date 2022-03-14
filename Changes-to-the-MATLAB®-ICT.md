@@ -2,8 +2,8 @@
 As of this writing (14.03.2021), the MATLAB® Instrument Control Toolbox (ICT) is undergoing a transitional phase where old functions are being phased out.
 This also affects functions used in this repository, namely:
 
-The `visa` class, currently used in this repository will be removed in future releases (exact date unknown).
-Its functionality and the functionality of the `gpib` class will be replaced by the new `visadev` class.
+The `visa` class, currently used in this repository was introduced before R2006a and will be removed in future releases (exact date unknown).
+Its functionality and the functionality of the `gpib` class will be replaced by the new `visadev` class, introduced with R2021a.
 There exists an article on the MathWorks Help Center [here](https://de.mathworks.com/help/instrument/transition-your-code-to-visadev-interface.html), which describes how to replace the old code.
 
 I am planning to update the code to the new functionality, but I have jet to familiarise myself with it.
